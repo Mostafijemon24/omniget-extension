@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="OmniGet Extension — find downloadable media on any page and send it to the OmniGet desktop app" width="100%">
+  <img src=".github/assets/banner.jpg" alt="OmniGet Extension — find downloadable media on any page and send it to the OmniGet desktop app" width="100%">
 </p>
 
 <h1 align="center">OmniGet Browser Extension</h1>
